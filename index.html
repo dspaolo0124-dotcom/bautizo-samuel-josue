@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bautizo de Samuel y Josue</title>
+  <meta name="description" content="Acompáñanos a celebrar el bautizo de Samuel y Josue Peña Hernández. Sábado 12 de diciembre.">
+  <meta property="og:title" content="Bautizo de Samuel y Josue">
+  <meta property="og:description" content="Sábado 12 de diciembre · Salón de recepciones “Las Palmeras”, Chincha Alta">
+  <meta property="og:image" content="assets/img/foto-hermanos.webp">
+  <meta name="theme-color" content="#2a497a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=EB+Garamond:wght@400&family=Gilda+Display&family=Manrope:wght@400;500&family=Pinyon+Script&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="locked">
+
+  <!-- Portada / sobre -->
+  <div class="cover" id="cover">
+    <div class="cover__wash" aria-hidden="true"></div>
+    <div class="cover__inner">
+      <svg class="cross cross--lg" viewBox="0 0 60 100" aria-hidden="true"><use href="#cross"/></svg>
+      <p class="pagella f-21 upper">Nuestro bautizo</p>
+      <h1 class="citadel f-60" data-env="NOMBRES">Samuel y Josue</h1>
+      <p class="seasons f-19 upper spaced" data-env-tpl="{DIA} · {MES}">12 · Diciembre</p>
+      <button class="btn btn--gold" id="openBtn" type="button">Abrir invitación</button>
+      <p class="cover__hint">Toca para comenzar ♪</p>
+    </div>
+    <img class="cover__flowers" src="assets/img/flores.webp" alt="" aria-hidden="true">
+  </div>
+
+  <!-- Música -->
+  <audio id="music" src="assets/musica.mp3" loop preload="none"></audio>
+  <button class="music-btn" id="musicBtn" type="button" aria-label="Pausar o reproducir música" hidden>
+    <span class="music-btn__icon" aria-hidden="true">♪</span>
+  </button>
+
+  <!-- Fondo continuo: manchas de acuarela que se mueven al hacer scroll -->
+  <div class="wash wash--1" data-parallax="0.15" aria-hidden="true"></div>
+  <div class="wash wash--2" data-parallax="-0.1" aria-hidden="true"></div>
+
+  <main class="page">
+
+    <!-- 1. Inicio -->
+    <section class="sec sec--hero">
+      <img class="deco deco--right" src="assets/img/flores-2.webp" alt="" aria-hidden="true" data-parallax="-0.08">
+      <div class="halo anim" data-anim="drop" aria-hidden="true">
+        <svg class="cross" viewBox="0 0 60 100"><use href="#cross"/></svg>
+      </div>
+      <p class="seasons f-19 upper spaced anim">Acompáñanos a<br>celebrar el</p>
+      <h2 class="pagella f-35 upper anim" data-anim="zoom">Bautizo</h2>
+      <p class="seasons f-21 upper anim">de nuestros hijos</p>
+      <p class="rhyme f-66 anim" data-anim="write" data-env="NOMBRES">Samuel y Josue</p>
+      <p class="rhyme f-66 anim" data-anim="write" data-env="APELLIDOS">Peña Hernández</p>
+      <div class="swipe-hint anim" aria-hidden="true">
+        <svg class="swipe-hint__hand" viewBox="0 0 48 64">
+          <!-- estela del deslizamiento -->
+          <path class="swipe-hint__trail" d="M19 16V3" />
+          <path class="swipe-hint__trail" d="M14 7l5-5 5 5" />
+          <!-- mano con el índice extendido -->
+          <path d="M16 38V22a3 3 0 0 1 6 0v12m0-4a3 3 0 0 1 6 0v4m0-2a3 3 0 0 1 6 0v3m0-1a3 3 0 0 1 6 0v9c0 9-6 15-14 15h-2c-5 0-8-2-10-6l-6-10a3 3 0 0 1 5-3l3 4" />
+        </svg>
+        <span class="swipe-hint__text">Desliza</span>
+      </div>
+      <img class="deco deco--left" src="assets/img/flores.webp" alt="" aria-hidden="true" data-parallax="0.08">
+    </section>
+
+    <div class="sep anim" data-anim="line" aria-hidden="true"><svg viewBox="0 0 60 100"><use href="#cross"/></svg></div>
+
+    <!-- 2. Foto + oración -->
+    <section class="sec">
+      <img class="photo anim" data-anim="zoom" src="assets/img/foto-hermanos.webp" alt="Samuel y Josue" loading="lazy">
+      <p class="prayer f-18 anim">Señor, hoy nos presentamos ante ti para ser bañados con la gracia de tu amor.</p>
+      <p class="prayer f-18 anim">Toma nuestros pequeños corazones, tómalos en tus benditas manos y jamás te separes de nosotros.</p>
+    </section>
+
+    <div class="sep anim" data-anim="line" aria-hidden="true"><svg viewBox="0 0 60 100"><use href="#cross"/></svg></div>
+
+    <!-- 3. Padres -->
+    <section class="sec">
+      <img class="deco deco--right deco--sm" src="assets/img/flores-2.webp" alt="" aria-hidden="true" data-parallax="-0.12">
+      <p class="pagella f-19 anim">Con el amor, cariño y la<br>bendición de</p>
+      <h2 class="citadel f-45 anim" data-anim="write">Nuestros Padres</h2>
+      <img class="photo anim" data-anim="zoom" src="assets/img/foto-familia.webp" alt="Familia Peña Hernández" loading="lazy">
+      <p class="person f-21 anim" data-anim="left"><em data-env="PAPA">Paolo Josue Peña Rojas</em></p>
+      <p class="person f-21 anim" data-anim="right" data-env="MAMA">Milagros Hernández Quijandria</p>
+    </section>
+
+    <div class="sep anim" data-anim="line" aria-hidden="true"><svg viewBox="0 0 60 100"><use href="#cross"/></svg></div>
+
+    <!-- 4. Padrinos -->
+    <section class="sec">
+      <img class="deco deco--left deco--sm" src="assets/img/flores.webp" alt="" aria-hidden="true" data-parallax="0.12">
+      <p class="pagella f-19 anim">Y el cariño de nuestros<br>padrinos</p>
+
+      <h2 class="citadel f-45 anim" data-anim="write" data-env-tpl="Padrinos de {NOMBRE_1}">Padrinos de Samuel</h2>
+      <p class="person person--it f-21 anim" data-anim="left" data-env="PADRINO_1">Tasayco Orbegoso Luis</p>
+      <p class="person person--it f-21 anim" data-anim="right" data-env="MADRINA_1">Hernández Tasayco Milagros</p>
+      <img class="snap anim" data-anim="zoom" src="assets/img/padrinos-samuel.jpg" alt="Bautizo de Samuel con sus padrinos" loading="lazy">
+
+      <svg class="flourish anim" data-anim="zoom" viewBox="0 0 240 30" aria-hidden="true"><use href="#flourish"/></svg>
+
+      <h2 class="citadel f-45 anim" data-anim="write" data-env-tpl="Padrinos de {NOMBRE_2}">Padrinos de Josue</h2>
+      <p class="person person--it f-21 anim" data-anim="left" data-env="PADRINO_2">Correa Ramos Maurizio</p>
+      <p class="person person--it f-21 anim" data-anim="right" data-env="MADRINA_2">Ramos Orbegozo Leonela</p>
+      <img class="snap anim" data-anim="zoom" src="assets/img/padrinos-josue.jpg" alt="Bautizo de Josue con sus padrinos" loading="lazy">
+    </section>
+
+    <div class="sep anim" data-anim="line" aria-hidden="true"><svg viewBox="0 0 60 100"><use href="#cross"/></svg></div>
+
+    <!-- 5. Fecha, cuenta regresiva y lugar -->
+    <section class="sec sec--date">
+      <h2 class="pagella f-21 upper anim">Nuestro bautizo</h2>
+      <p class="citadel f-60 anim" data-anim="write" data-env="NOMBRES">Samuel y Josue</p>
+      <p class="fors fors--grey f-12 anim">Acompáñanos en este día tan especial<br>lleno de fe, amor y bendiciones.</p>
+
+      <div class="date anim" data-anim="zoom">
+        <span class="pagella f-15 upper" data-env="DIA_SEMANA">Sábado</span>
+        <span class="date__day pagella f-26" data-env="DIA">12</span>
+        <span class="pagella f-15 upper" data-env="MES">Diciembre</span>
+      </div>
+      <p class="pagella f-21 upper anim" data-env-tpl="Hora: {HORA}">Hora: 9:00 p.m.</p>
+
+      <div class="countdown" id="countdown" aria-live="polite">
+        <div class="anim" data-anim="pop"><b data-cd="d">00</b><small>Días</small></div>
+        <div class="anim" data-anim="pop"><b data-cd="h">00</b><small>Horas</small></div>
+        <div class="anim" data-anim="pop"><b data-cd="m">00</b><small>Min</small></div>
+        <div class="anim" data-anim="pop"><b data-cd="s">00</b><small>Seg</small></div>
+      </div>
+      <p class="countdown-done rhyme f-45" id="countdownDone" hidden>¡Hoy es el gran día!</p>
+
+      <div class="place anim">
+        <svg class="glasses" viewBox="0 0 48 40" aria-hidden="true"><use href="#glasses"/></svg>
+        <p class="fors f-13"><span data-env="SALON">Salón de recepciones "Las Palmeras"</span><br><span data-env="DIRECCION">Prolongación Andrés Razuri N° 587 - Chincha Alta</span></p>
+      </div>
+
+      <div class="actions anim">
+        <a class="btn btn--navy" id="mapBtn" target="_blank" rel="noopener">Ver ubicación</a>
+      </div>
+    </section>
+
+    <div class="sep anim" data-anim="line" aria-hidden="true"><svg viewBox="0 0 60 100"><use href="#cross"/></svg></div>
+
+    <!-- 6. Confirmación -->
+    <section class="sec sec--end">
+      <img class="deco deco--right" src="assets/img/flores-2.webp" alt="" aria-hidden="true" data-parallax="-0.08">
+      <div class="halo anim" data-anim="drop" aria-hidden="true">
+        <svg class="cross" viewBox="0 0 60 100"><use href="#cross"/></svg>
+      </div>
+      <h2 class="rhyme rhyme--navy f-59 anim" data-anim="write">¡Te esperamos!</h2>
+      <a class="confirm f-19 anim" data-anim="pop" id="rsvpBtn" target="_blank" rel="noopener">Confirma tu asistencia</a>
+      <svg class="flourish anim" data-anim="zoom" viewBox="0 0 240 30" aria-hidden="true"><use href="#flourish"/></svg>
+      <img class="deco deco--left" src="assets/img/flores.webp" alt="" aria-hidden="true" data-parallax="0.06">
+    </section>
+
+  </main>
+
+  <!-- Gráficos reutilizables -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#f3dfa2"/>
+        <stop offset=".45" stop-color="#c9a24d"/>
+        <stop offset=".7" stop-color="#e9cf86"/>
+        <stop offset="1" stop-color="#a77d2c"/>
+      </linearGradient>
+      <symbol id="cross" viewBox="0 0 60 100">
+        <path d="M25 2h10v26h23v10H35v60H25V38H2V28h23z" fill="url(#gold)"/>
+        <circle cx="30" cy="33" r="6" fill="#fff" stroke="url(#gold)" stroke-width="2"/>
+        <circle cx="30" cy="33" r="2.5" fill="#6f95cf"/>
+      </symbol>
+      <!-- Adorno dorado con corazones (como en Canva) -->
+      <symbol id="flourish" viewBox="0 0 240 30">
+        <g fill="none" stroke="#c9a24d" stroke-width="1.6" stroke-linecap="round">
+          <path d="M84 15H40c-8 0-12-9-5-12 6-2 9 6 3 8-3 1-5-2-3-4M40 15c-10 0-16 2-22 6-5 3-12 2-12-4 0-5 7-7 10-3"/>
+          <path d="M156 15h44c8 0 12-9 5-12-6-2-9 6-3 8 3 1 5-2 3-4M200 15c10 0 16 2 22 6 5 3 12 2 12-4 0-5-7-7-10-3"/>
+        </g>
+        <g fill="none" stroke="#2a497a" stroke-width="1.4">
+          <path d="M120 24c-9-6-13-10-13-15a5 5 0 0 1 13-2 5 5 0 0 1 13 2c0 5-4 9-13 15z"/>
+          <path d="M98 20c-5-3-7-5-7-8a3 3 0 0 1 7-1 3 3 0 0 1 7 1c0 3-2 5-7 8z"/>
+          <path d="M142 20c-5-3-7-5-7-8a3 3 0 0 1 7-1 3 3 0 0 1 7 1c0 3-2 5-7 8z"/>
+        </g>
+      </symbol>
+      <!-- Copas de brindis -->
+      <symbol id="glasses" viewBox="0 0 48 40">
+        <g fill="none" stroke="#2a497a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M8 6l10 3-2 9c-1 4-5 5-8 3s-4-6-2-10zM13 21l-3 12M5 32l10 2"/>
+          <path d="M40 6l-10 3 2 9c1 4 5 5 8 3s4-6 2-10zM35 21l3 12M43 32l-10 2"/>
+          <path d="M22 2l2 3M26 2l-2 3M24 0v3"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
